@@ -4,6 +4,10 @@ on:
   schedule:
     - cron: "0 0 * * *"
   workflow_dispatch:
+  # redraw at once when the colours below change
+  push:
+    branches: [main]
+    paths: [.github/workflows/snake.yml]
 
 permissions:
   contents: write
@@ -17,8 +21,8 @@ jobs:
         with:
           github_user_name: PsydoV2
           outputs: |
-            output/github-contribution-grid-snake.svg
-            output/github-contribution-grid-snake-dark.svg?palette=github-dark
+            output/github-contribution-grid-snake.svg?color_snake=#3b0d22&color_dots=#eef2e8,#cfe8b4,#9cca7c,#5a9a5c,#1d5f52
+            output/github-contribution-grid-snake-dark.svg?color_snake=#f7d768&color_dots=#1b1a20,#3a5236,#668f53,#9cca7c,#cfe8b4
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4
