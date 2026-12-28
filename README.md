@@ -16,11 +16,13 @@ I build web apps, games and self-hosted tools, and I care about how they look an
   <a href="https://lazysentry.sfalter.de/"><img src="assets/project-lazysentry.svg" alt="LazySentry: self-hosted security dashboard for your repositories" width="49%"></a>
   <a href="https://tailgrain.sfalter.de/"><img src="assets/project-tailgrain.svg" alt="Tailgrain: self-hosted log viewer in one container" width="49%"></a>
   <a href="https://github.com/PsydoV2/SCSConfigStudio"><img src="assets/project-scsconfigstudio.svg" alt="SCS Config Studio: desktop app for the hidden settings of ETS2 and ATS" width="49%"></a>
+  <a href="https://github.com/PsydoV2/OutfitStudio"><img src="assets/project-outfitstudio.svg" alt="Outfit Studio: desktop app for your own digital wardrobe" width="49%"></a>
   <a href="https://grimix.sfalter.de/"><img src="assets/project-grimix.svg" alt="Grimix: captcha that recognises faces and gestures on your device" width="49%"></a>
   <a href="https://skribblex.sfalter.de/"><img src="assets/project-skribblex.svg" alt="SkribbleX: drawing and guessing game as a Discord activity" width="49%"></a>
   <a href="https://geobingo.sfalter.de/"><img src="assets/project-geobingo.svg" alt="GeoBingo Go: photo bingo played outside in teams" width="49%"></a>
   <a href="https://arcadearena.sfalter.de/"><img src="assets/project-arcadearena.svg" alt="Arcade Arena: twelve arcade games in the browser" width="49%"></a>
   <a href="https://sfalter.de/projects/calmbreach"><img src="assets/project-calmbreach.svg" alt="CalmBreach: relaxed tactical shooter for Windows" width="49%"></a>
+  <a href="https://bellwork.sfalter.de/"><img src="assets/project-bellwork.svg" alt="Bellwork: free kettlebell workout planner and timer" width="49%"></a>
   <a href="https://roadbook.sfalter.de/"><img src="assets/project-roadbook.svg" alt="Roadbook Nav: offline motorcycle navigation" width="49%"></a>
   <a href="https://beerhunter.sfalter.de/"><img src="assets/project-beerhunter.svg" alt="BeerHunter: app for finding craft beer nearby" width="49%"></a>
 </p>

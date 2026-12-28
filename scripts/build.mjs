@@ -22,11 +22,13 @@ const PROJECTS = [
   ["lazysentry", "LazySentry", "Security dashboard", "Watches your repos for CVEs, stale packages and leaked secrets.", "#bfa8f7", WINE],
   ["tailgrain", "Tailgrain", "Self-hosted log viewer", "Mount a folder, start one container, search in the browser.", "#f49a63", WINE],
   ["scsconfigstudio", "SCS Config Studio", "Desktop app for ETS2 and ATS", "Tunes the settings the game menu hides.", "#28333c", "#ffc13d"],
+  ["outfitstudio", "Outfit Studio", "Desktop app", "An AI puts together outfits from the clothes you already own.", "#efe8da", "#1f5145"],
   ["grimix", "Grimix", "On-device AI captcha", "Pull a face to prove you are human. No frame leaves your device.", "#38277f", "#e4f4d2"],
   ["skribblex", "SkribbleX", "Discord activity", "Drawing and guessing with friends, built from scratch.", "#ffd52e", WINE],
   ["geobingo", "GeoBingo Go", "Multiplayer game", "Teams race outside to photograph a shared bingo board.", "#4549c9", "#e4f4d2"],
   ["arcadearena", "Arcade Arena", "Browser games", "A neon arcade hall with twelve cabinets and high scores.", "#ff94d4", WINE],
   ["calmbreach", "CalmBreach", "Singleplayer shooter", "A relaxed tactical shooter with lo-fi beats, made in Unity.", "#1d5f52", "#e4f4d2"],
+  ["bellwork", "Bellwork", "Kettlebell workouts", "Plan a session, press start and follow the animated figure.", "#ff6a2b", "#0d0e10"],
   ["roadbook", "Roadbook Nav", "Offline navigation", "A bare-minimum motorcycle display that needs no signal.", "#d3f24a", WINE],
   ["beerhunter", "BeerHunter", "Location-based app", "Find out which shelf your craft beer is on.", "#f0b647", "#3b0d22"],
 ];
