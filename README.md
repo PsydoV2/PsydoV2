@@ -25,12 +25,14 @@ I build web apps, games and self-hosted tools, and I care about how they look an
   <a href="https://bellwork.sfalter.de/"><img src="assets/project-bellwork.svg" alt="Bellwork: free kettlebell workout planner and timer" width="49%"></a>
   <a href="https://roadbook.sfalter.de/"><img src="assets/project-roadbook.svg" alt="Roadbook Nav: offline motorcycle navigation" width="49%"></a>
   <a href="https://beerhunter.sfalter.de/"><img src="assets/project-beerhunter.svg" alt="BeerHunter: app for finding craft beer nearby" width="49%"></a>
+  <a href="https://github.com/PsydoV2/Apish"><img src="assets/project-apish.svg" alt="Apish: API client for the terminal" width="49%"></a>
+  <a href="https://github.com/PsydoV2?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-next-dark.svg"><img src="assets/project-next-light.svg" alt="Next project: still in its cocoon" width="49%"></picture></a>
 </p>
 
 ## What I work with
 
 - **Web and apps:** TypeScript, React, Next.js, React Native, Expo, Electron, Tauri, Angular
-- **Backend:** Node.js, Express, PHP, Symfony, C#, .NET, Python, Java
+- **Backend:** Node.js, Express, PHP, Symfony, C#, .NET, Python, Java, Go
 - **Data:** MySQL, MariaDB, SQLite, Redis
 - **Home and servers:** Docker, Home Assistant, MQTT, Raspberry Pi, Pi-hole, Ubiquiti, Apache, Jenkins
 - **Design and 3D:** Figma, Blender, Unity

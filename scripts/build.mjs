@@ -31,6 +31,7 @@ const PROJECTS = [
   ["bellwork", "Bellwork", "Kettlebell workouts", "Plan a session, press start and follow the animated figure.", "#ff6a2b", "#0d0e10"],
   ["roadbook", "Roadbook Nav", "Offline navigation", "A bare-minimum motorcycle display that needs no signal.", "#d3f24a", WINE],
   ["beerhunter", "BeerHunter", "Location-based app", "Find out which shelf your craft beer is on.", "#f0b647", "#3b0d22"],
+  ["apish", "Apish", "Terminal API client", "Build a request, send it, read the response, all in the shell.", "#5b21b6", "#fcd34d"],
 ];
 
 // ---------------------------------------------------------------- type
@@ -179,6 +180,14 @@ function card(title, kind, line, bg, fg) {
 `;
 }
 
+/** The empty seat at the end of the grid: an outline only, waiting for a project. */
+function blank(title, kind, line, fg) {
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 270" role="img" aria-label="${title}: ${line}">
+<rect x="3" y="3" width="594" height="264" rx="22" fill="${fg}" fill-opacity=".06" stroke="${fg}" stroke-opacity=".55" stroke-width="3" stroke-dasharray="14 11" stroke-linecap="round"/>
+<g fill="${fg}">${text(medium, kind, 36, 56, 27)}${text(bold, title, 34, 160, 66, -0.02)}${text(medium, line, 36, 214, 29)}</g></svg>
+`;
+}
+
 function pill(label, bg, fg) {
   const w = Math.round(width(bold, label, 26) + 56);
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${w * 0.72}" height="${56 * 0.72}" viewBox="0 0 ${w} 56" role="img" aria-label="${label}"><path d="M10 0H${w - 28}A28 28 0 0 1 ${w - 28} 56H10A10 10 0 0 1 0 46V10A10 10 0 0 1 10 0Z" fill="${bg}"/><g fill="${fg}">${text(bold, label, 24, 37, 26)}</g></svg>
@@ -190,6 +199,8 @@ const save = (name, svg) => writeFileSync(new URL(`assets/${name}.svg`, root), s
 save("hero-light", await hero(LUNA, WINE, [WINE, "#45122a", "#330a1d"], 0.2, 0.3));
 save("hero-dark", await hero(WINE, LUNA, [LUNA, "#d8eec1", "#c3dfa6"], 0.42, 0.1));
 for (const [slug, ...rest] of PROJECTS) save(`project-${slug}`, card(...rest));
+save("project-next-light", blank("Coming soon", "Next project", "Still in its cocoon.", WINE));
+save("project-next-dark", blank("Coming soon", "Next project", "Still in its cocoon.", LUNA));
 for (const [slug, label] of [["web", "sfalter.de"], ["linkedin", "LinkedIn"], ["instagram", "Instagram"]]) {
   save(`link-${slug}-light`, pill(label, WINE, LUNA));
   save(`link-${slug}-dark`, pill(label, LUNA, WINE));
